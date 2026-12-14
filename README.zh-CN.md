@@ -1,5 +1,7 @@
 # Auto Ontology
 
+**语言**：简体中文 ｜ [English](./README.md)
+
 ![BEAVER 榜第 1](https://img.shields.io/badge/BEAVER_leaderboard-%231-76b900)
 
 ![BIRD-Interact 榜第 1](https://img.shields.io/badge/BIRD--Interact_leaderboard-%231-76b900)

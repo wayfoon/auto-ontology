@@ -6,6 +6,8 @@ SPDX-License-Identifier: Apache-2.0
 
 # Auto Ontology
 
+**Language**: English | [简体中文](./README.zh-CN.md)
+
 [![#1 on the BEAVER leaderboard](https://img.shields.io/badge/BEAVER_leaderboard-%231-76b900)](https://beaverbench.github.io/#leaderboard)
 [![#1 on the BIRD-Interact leaderboard](https://img.shields.io/badge/BIRD--Interact_leaderboard-%231-76b900)](https://bird-interact.github.io/)
 
